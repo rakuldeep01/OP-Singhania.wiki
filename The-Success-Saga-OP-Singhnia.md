@@ -4,7 +4,7 @@ The book recollects many anecdotes and stories from childhood, his time at schoo
 
 Personal tragedies have not been left out. The time when he lost his father and how he felt when conferred with many awards and recognitions have been written in much detail.
 
-Above all, as **[OP Signhania](https://www.linkedin.com/pulse/op-singhania-true-professional-ram-singh/)** always quotes being “Reasonably Honest” is the ultimate guidance to help you excel in your life. Your journey towards the end of this life will be accompanied by many people- good and bad. You have to fight your own battle and as Swami Vivekananda quoted;“Learn everything good from others, but absorb it in your own way; do not become others”.
+Above all, as **[OP Singhania](https://www.linkedin.com/pulse/op-singhania-true-professional-ram-singh/)** always quotes being “Reasonably Honest” is the ultimate guidance to help you excel in your life. Your journey towards the end of this life will be accompanied by many people- good and bad. You have to fight your own battle and as Swami Vivekananda quoted;“Learn everything good from others, but absorb it in your own way; do not become others”.
 
 This is a rendition of the struggles, of the relationships between families, of the challenges faced, and of the test of times faced by the **[best C.A of Chattisgarh](https://blogbeats.me/blog/india/words-wisdom%E2%80%93-million-autobiography-singhania-with-lory-pattanaik/5cefb18d08472b0009efe0a6)** OP Singhania who survived with his utmost dedication, honesty and hard work in personal and professional life. 
 
